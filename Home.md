@@ -1,7 +1,8 @@
 ## Center Column
 
 ### Todos
-Write a Bash script to flash a hex file to an Arduino **Uno** on Linux.
+* Write a Bash script to flash a hex file to an Arduino **Uno** on Linux.
+* Figure out if the `.standard.hex` file produced by "Export Compiled Binary" in Arduino works, or if should use the binary in `C:\Users\THE_USER\AppData\Local\Temp\arduino_build_NUMBER/FILENAME.hex`.
 
 ### Dependencies
 * [Heimdall](https://github.com/ElectronicToast/heimdall) hardware abstraction library for Bifröst
