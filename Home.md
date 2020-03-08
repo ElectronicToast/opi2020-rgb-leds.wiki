@@ -1,20 +1,5 @@
-## Center Column
+Welcome to the repository for individually-addressable music reactive RGB LED code at OPI 2020!
 
-### Todos
-* Write a Bash script to flash a hex file to an Arduino **Uno** on Linux.
-* Figure out if the `.standard.hex` file produced by "Export Compiled Binary" in Arduino works, or if should use the binary in `C:\Users\THE_USER\AppData\Local\Temp\arduino_build_NUMBER/FILENAME.hex`.
+If you are not a Caltech undergraduate student, [this](https://en.wikipedia.org/wiki/House_System_at_the_California_Institute_of_Technology#OPI) explains what OPI is. 
 
-### Dependencies
-* [Heimdall](https://github.com/ElectronicToast/heimdall) hardware abstraction library for Bifröst
-* OPI2020CenterColumn library
-* FastLED
-* ArduinoFHT
-
-### Workflow
-* Copy the Heimdall and OPI2020CenterColumn libraries to your Arduino library directory
-* Write code
-* Compile for Arduino **Uno** and export the compiled binary `.hex` to `center-console/bin/`
-* Commit and push
-* Pull binary on remote server
-* Flash using script
-
+If you are a Caltech undergraduate from the far distant future - particularly a Rudd hoping to build an amazing RGB LED setup - you have stumbled upon the right repository. I (Ray Sun, B.S. EE 2020) led the development of music reactive LEDs for OPI in my senior year.
