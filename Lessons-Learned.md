@@ -1,3 +1,23 @@
+## What Went Well
+
+### 1. Modularity
+
+The six music reactive center column RGB LED strips (6 x 60 LEDs, 1 n each) was controlled by one Bifröst RGB LED controller and powered by one computer power supply. I packaged these, with all the necessary wiring, into a cardboard box that I called "Valhalla" (despite the Doctor Who theme, I used names from Norse mythology to pay homage to Marvel OPI, 209, where music reactive RGB LEDs made their debut at Ruddock). What I had the night before OPI was a box that had, sticking out of it
+* 6 3-wire bundles with connectors (JST SM) ready to plug into individual LED strips, each about a meter long.
+* A USB cable, for serial connection to the Arduino Nano on Bifröst.
+* An aux 3.5mm stereo cable, for the line level music input to Bifröst.
+* A power cable for the PSU.
+The box was tested with the 6 strips on the ground that night, at 4:30 in the morning. The next day, we simply attached the strips into place on the center console, and I plugged in my box, and things worked.
+
+Of course, most electronics on OPI (and interhouse parties at Caltech in general) are done in a very ad-hoc fashion: breadboarding or deadbug soldering directly on the production setup is the norm. However, for electronics systems like RGB LED setups, which are substantially more complex than e.g. the LEDs and switches on the center console, a modular approach brings considerable benefit. I did not have to touch the internals of Valhalla all day leading up to and during OPI. Additionally, having a self-contained box that can just be plugged in on the day of OPI (and easily removed after, and reused for other purposes) is nice.
+
+## 2. Budgeting Time for Testing
+
+I had the experience of working on OPI up until the minute the party started with the first music reactive RGB LED setup at Ruddock in my time (2016-2020), Marvel OPI in 2019. With complex electronic-software systems like individually addressable RGB LEDs, this is ill advised. My advice for any Rudd who wishes to build something like the center column RGB LEDs:
+- Finalize hardware by the night before. That means hardware working and tested, but not necessarily mounted on the party.
+- Finalize software by the night before. Have all software that will end up on the hardware during the party prepared, version controlled, whatever.
+- Finish mounting the hardware on the party by dinnertime on the day of OPI.
+
 ## What Did Not Go Well
 
 ### 1. Parties and Wi-Fi don't interact well
