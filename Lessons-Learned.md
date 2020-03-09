@@ -13,7 +13,11 @@ Of course, most electronics on OPI (and interhouse parties at Caltech in general
 
 ## 2. Budgeting Time for Testing
 
-I had the experience of working on OPI up until the minute the party started with the first music reactive RGB LED setup at Ruddock in my time (2016-2020), Marvel OPI in 2019. With complex electronic-software systems like individually addressable RGB LEDs, this is ill advised. My advice for any Rudd who wishes to build something like the center column RGB LEDs:
+I had the experience of working on OPI up until the minute the party started with the first music reactive RGB LED setup at Ruddock in my time (2016-2020), Marvel OPI in 2019. With complex electronic-software systems like individually addressable RGB LEDs, this is ill advised. 
+
+I fortunately did not repeat this in 2020.
+
+My advice for any Rudd who wishes to build something like the center column RGB LEDs:
 - Finalize hardware by the night before. That means hardware working and tested, but not necessarily mounted on the party.
 - Finalize software by the night before. Have all software that will end up on the hardware during the party prepared, version controlled, whatever.
 - Finish mounting the hardware on the party by dinnertime on the day of OPI.
